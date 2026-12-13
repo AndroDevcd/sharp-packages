@@ -1,0 +1,14 @@
+{
+  "package": "github.com/androdevcd/yaml",
+  "description": "YAML 1.2 read into and written from a json_value, entirely in Sharp",
+  "tags": [
+    "yaml",
+    "files",
+    "text",
+    "data"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.2",
+  "sharp": "0.6.29",
+  "updated": "2026-12-13"
+}

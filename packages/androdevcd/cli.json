@@ -1,0 +1,16 @@
+{
+  "package": "github.com/androdevcd/cli",
+  "description": "Command line options, flags, arguments and sub commands declared on classes with annotations; help and errors as click writes them",
+  "tags": [
+    "cli",
+    "command-line",
+    "options",
+    "arguments",
+    "terminal",
+    "tools"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.6",
+  "updated": "2026-12-13"
+}

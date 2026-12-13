@@ -1,0 +1,18 @@
+{
+  "package": "github.com/androdevcd/html5",
+  "description": "An HTML5 parser (the WHATWG algorithm with its error recovery), a serializer and CSS selectors over the tree",
+  "tags": [
+    "html",
+    "html5",
+    "parser",
+    "dom",
+    "css",
+    "selectors",
+    "text",
+    "web"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.6",
+  "updated": "2026-12-13"
+}

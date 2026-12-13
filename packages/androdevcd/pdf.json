@@ -1,0 +1,16 @@
+{
+  "package": "github.com/androdevcd/pdf",
+  "description": "PDF files written from Sharp: pages, wrapped text in the 14 standard fonts, shapes, PNG and JPEG images, links",
+  "tags": [
+    "pdf",
+    "documents",
+    "files",
+    "text",
+    "images",
+    "print"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.6",
+  "updated": "2026-12-13"
+}

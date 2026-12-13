@@ -1,0 +1,18 @@
+{
+  "package": "github.com/androdevcd/ics",
+  "description": "iCalendar (RFC 5545) files read and written: events, to-dos, alarms, time zones and recurrence rules expanded to occurrences",
+  "tags": [
+    "ics",
+    "icalendar",
+    "calendar",
+    "events",
+    "recurrence",
+    "rrule",
+    "files",
+    "text"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.6",
+  "updated": "2026-12-13"
+}

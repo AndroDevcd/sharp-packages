@@ -1,0 +1,17 @@
+{
+  "package": "github.com/androdevcd/qrcode",
+  "description": "QR codes (ISO 18004) written as PNG, SVG, text blocks for the terminal or the module matrix",
+  "tags": [
+    "qrcode",
+    "qr",
+    "barcode",
+    "image",
+    "svg",
+    "png",
+    "terminal"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.6",
+  "updated": "2026-12-13"
+}

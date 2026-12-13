@@ -1,0 +1,19 @@
+{
+  "package": "github.com/androdevcd/terminal",
+  "description": "Tables, progress bars, spinners, trees, panels, rules and styled text for the terminal; widths measured in cells, colours off when the output is not a terminal",
+  "tags": [
+    "terminal",
+    "console",
+    "table",
+    "progress",
+    "spinner",
+    "tree",
+    "ansi",
+    "colors",
+    "cli"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.6",
+  "updated": "2026-12-13"
+}

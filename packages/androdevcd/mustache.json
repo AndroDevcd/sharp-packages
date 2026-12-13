@@ -1,0 +1,15 @@
+{
+  "package": "github.com/androdevcd/mustache",
+  "description": "Mustache templates: logic-less text from a json_value, a map or a class, with sections, partials and lambdas",
+  "tags": [
+    "mustache",
+    "templates",
+    "text",
+    "html",
+    "rendering"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.6",
+  "updated": "2026-12-13"
+}

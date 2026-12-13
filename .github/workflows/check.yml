@@ -1,0 +1,34 @@
+# A PULL REQUEST: every package file it touched is checked against GitHub (tools/package.py check), and the tools' own tests
+# run when the tools changed. The check needs no token: the tag list is git's own endpoint and settings.json a raw download.
+name: check
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  packages:
+    name: the package files
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: the tools' own tests
+        run: python3 -m unittest discover -s tools/tests
+
+      - name: which package files the pull request touched
+        id: touched
+        run: |
+          git diff --name-only "origin/${{ github.base_ref }}...HEAD" -- 'packages/**/*.json' > touched.txt
+          echo "$(wc -l < touched.txt) package files"
+          cat touched.txt
+
+      - name: check each against GitHub
+        run: |
+          if [ -s touched.txt ]; then xargs -a touched.txt python3 tools/package.py check; else echo "no package file changed"; fi
+
+      - name: the site builds from every package file
+        run: python3 tools/build_index.py build/site

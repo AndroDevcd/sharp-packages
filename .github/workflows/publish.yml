@@ -1,0 +1,47 @@
+# A MERGE TO MAIN: the shards and the manifest are built from packages/ (tools/build_index.py) and the folder is published to
+# GitHub Pages. hone and the Sharp site read it at https://androdevcd.github.io/sharp-packages/ a minute later.
+# Settings > Pages > Source must be "GitHub Actions" for the deploy step to be allowed.
+name: publish
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true        # (a newer merge supersedes a build in progress)
+
+jobs:
+  build:
+    name: the shards and the manifest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: the tools' own tests
+        run: python3 -m unittest discover -s tools/tests
+
+      - name: build
+        run: python3 tools/build_index.py site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    name: GitHub Pages
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

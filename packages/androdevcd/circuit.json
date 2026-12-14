@@ -1,0 +1,20 @@
+{
+  "package": "github.com/androdevcd/circuit",
+  "description": "Hardware from Sharp on the Linux kernel interfaces: GPIO, I2C, SPI, PWM and serial; LEDs, buttons, motors and sensors; circuits that check themselves",
+  "tags": [
+    "hardware",
+    "gpio",
+    "i2c",
+    "spi",
+    "serial",
+    "pwm",
+    "raspberry-pi",
+    "embedded",
+    "iot",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.6",
+  "updated": "2026-12-14"
+}

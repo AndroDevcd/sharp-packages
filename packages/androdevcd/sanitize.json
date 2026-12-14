@@ -1,0 +1,17 @@
+{
+  "package": "github.com/androdevcd/sanitize",
+  "description": "An HTML sanitizer: an allowlist of elements, attributes and URL schemes over the html5 tree, so user text can be shown safely",
+  "tags": [
+    "html",
+    "sanitizer",
+    "xss",
+    "security",
+    "allowlist",
+    "web",
+    "text"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.6",
+  "updated": "2026-12-14"
+}

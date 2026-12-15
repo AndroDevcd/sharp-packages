@@ -1,0 +1,15 @@
+{
+  "package": "github.com/androdevcd/jsonpath",
+  "description": "JSONPath queries (RFC 9535) over JSON values: find values by path, with filters, functions and normalized paths",
+  "tags": [
+    "json",
+    "jsonpath",
+    "query",
+    "rfc9535",
+    "data"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.8",
+  "updated": "2026-12-15"
+}

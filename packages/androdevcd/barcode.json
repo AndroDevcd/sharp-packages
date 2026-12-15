@@ -1,0 +1,19 @@
+{
+  "package": "github.com/androdevcd/barcode",
+  "description": "Barcodes (Code 128, EAN-13/8/5/2, UPC-A/E, Code 39, Code 93, ITF, Codabar, MSI, Pharmacode) written as SVG, PNG or bar patterns",
+  "tags": [
+    "barcode",
+    "code128",
+    "ean",
+    "upc",
+    "code39",
+    "itf",
+    "svg",
+    "png",
+    "label"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.8",
+  "updated": "2026-12-15"
+}

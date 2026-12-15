@@ -1,0 +1,18 @@
+{
+  "package": "github.com/androdevcd/mdns",
+  "description": "mDNS and DNS-SD (RFC 6762, 6763): announce a service on the local network, find services by type, resolve .local names",
+  "tags": [
+    "mdns",
+    "dns-sd",
+    "zeroconf",
+    "bonjour",
+    "discovery",
+    "network",
+    "multicast",
+    "local"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "sharp": "0.7.7",
+  "updated": "2026-12-14"
+}
